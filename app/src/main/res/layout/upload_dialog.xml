@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Judul Tugas"
+        app:boxBackgroundMode="outline"
+        app:boxStrokeColor="#5E35B1"
+        app:hintTextColor="#5E35B1">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editTextTitleBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapWords"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Deskripsi (Opsional)"
+        app:boxBackgroundMode="outline"
+        app:boxStrokeColor="#5E35B1"
+        app:hintTextColor="#5E35B1">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editTextDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:gravity="top"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Deadline"
+        app:boxBackgroundMode="outline"
+        app:boxStrokeColor="#5E35B1"
+        app:hintTextColor="#5E35B1"
+        app:endIconMode="custom"
+        app:endIconDrawable="@android:drawable/ic_menu_my_calendar"
+        app:endIconTint="#5E35B1">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editTextRelease"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

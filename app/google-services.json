@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22126244874",
+    "project_id": "post8pmob-77009",
+    "storage_bucket": "post8pmob-77009.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22126244874:android:5be6af5457f610b281dbf3",
+        "android_client_info": {
+          "package_name": "com.fikri.post8pmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUtHrevQ6Q_VrXAK5oBp4SP_zPNMxrOGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
